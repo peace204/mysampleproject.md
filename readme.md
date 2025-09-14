@@ -79,4 +79,8 @@ ___
 <!-- quote -->
 >Your mouth is the gate-way to your body, healthy mouth, healthy body.
 
+<!-- image -->
+![Anatomy of a Tooth diagram](
+https://tse3.mm.bing.net/th/id/OIP.aHX8h-rHEOV_N11vR5oj-gHaHx?r=0&w=976&h=1024&rs=1&pid=ImgDetMain&o=7&rm=3)
 
+![tooth](https://c8.alamy.com/comp/B2TT5M/human-tooth-B2TT5M.jpg)
